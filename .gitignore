@@ -25,3 +25,20 @@ __pycache__/
 
 # One-off local helpers (kept in parent dir, not part of the repo)
 /create_arch_ppt.py
+
+# Local inspection dumps and temporary PDF preview output
+/current_dump.txt
+/current_dump2.txt
+/pdf_preview/
+
+# Temporary local helper scripts
+/tmp_dump.py
+/tmp_fix.py
+/tmp_fix2.py
+/tmp_fontcheck.py
+/tmp_fontfix.py
+/tmp_inspect.py
+/tmp_pages.py
+/tmp_styles.py
+/tmp_textcheck.py
+/tmp_wordcount.py
